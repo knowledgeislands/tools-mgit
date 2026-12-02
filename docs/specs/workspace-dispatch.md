@@ -1,6 +1,6 @@
 # Workspace discovery and dispatch — MGIT-WS
 
-This as-built area specifies how [mgit specifications](index.md) represent repository sets, select repositories, and run ordinary commands across resulting checkouts. It excludes repository-structure conversion and worktree mutation.
+This as-built area specifies how [mgit specifications](_index.md) represent repository sets, select repositories, and run ordinary commands across resulting checkouts. It excludes repository-structure conversion and worktree mutation.
 
 ## Repository-set sources
 
