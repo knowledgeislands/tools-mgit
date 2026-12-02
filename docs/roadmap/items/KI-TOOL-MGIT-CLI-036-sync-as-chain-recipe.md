@@ -1,16 +1,16 @@
 ---
-id: KI-TOOL-MGIT-CLI-036
-area: CLI
+ki-id: KI-TOOL-MGIT-CLI-036
+ki-area: CLI
 title: Sync as chain recipe
-priority: medium
-size: l
-assignee: work/ki.tools
-status: triage
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-11-26T02:55:00Z
-updated_at: 2026-11-26T02:55:00Z
+ki-priority: medium
+ki-size: l
+ki-assignee: work/ki.tools
+ki-status: triage
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-11-26T02:55:00Z
+ki-updated-at: 2026-11-26T02:55:00Z
 ---
 
 # KI-TOOL-MGIT-CLI-036: Sync as chain recipe

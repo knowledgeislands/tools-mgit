@@ -1,6 +1,6 @@
 ---
-areas: { CLI: 36 }
-work: ki.sop.tools
+ki-areas: { CLI: 36 }
+ki-work: ki.sop.tools
 ---
 
 # Roadmap issue ledger

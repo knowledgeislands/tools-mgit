@@ -1,20 +1,20 @@
 ---
-id: KI-TOOL-MGIT-CLI-034
-area: CLI
+ki-id: KI-TOOL-MGIT-CLI-034
+ki-area: CLI
 title: Push honours sync veto
-kind: deliver
-purpose: corrective
-component: cli
-priority: high
-size: s
-assignee: work/ki.summit
-horizon: next
-status: draft
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-11-21T10:58:22Z
-updated_at: 2026-11-22T20:28:53Z
+ki-kind: deliver
+ki-purpose: corrective
+ki-component: cli
+ki-priority: high
+ki-size: s
+ki-assignee: work/ki.summit
+ki-horizon: next
+ki-status: draft
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-11-21T10:58:22Z
+ki-updated-at: 2026-11-22T20:28:53Z
 ---
 
 # Push honours sync veto
@@ -27,7 +27,7 @@ Let a repository that sets `git config mgit.syncPush false` opt out of every pus
 
 Kitteth reported on 21 November 2026 that held commits went out on 19 and 20 November through Kris's own `mgit sync --push` and `mgit push`. [KI-TOOL-MGIT-CLI-033](https://github.com/knowledgeislands/tools-mgit/blob/70fffecb60e252880844892e21a9abd4625cb48b/docs/roadmap/KI-TOOL-MGIT-CLI-033-sync-push-guard.md), awaiting review, delivered Kris's MGIT-PUSH-GUARD decision: `mgit sync` pushes only with `--push`, and `mgit.syncPush` false is a hard per-repository veto that neither `--push` nor `-i` overrides.
 
-The code confirms the gap. `push` is not an mgit-owned command (`is_mgit_command` in [`bin/mgit`](../../bin/mgit) names only `register`, `repair`, `doctor`, `diag`, `sync`, `overview`, `structure`, `worktree`, `chain`, `learn`, `completion`, `help` and `config`), so `mgit push` is ordinary Git pass-through and runs `git push` in every selected checkout. `mgit.syncPush` is read only inside `sync_command`. A `push` step in `mgit chain` runs the same pass-through, so it ignores the veto too.
+The code confirms the gap. `push` is not an mgit-owned command (`is_mgit_command` in [`bin/mgit`](../../../bin/mgit) names only `register`, `repair`, `doctor`, `diag`, `sync`, `overview`, `structure`, `worktree`, `chain`, `learn`, `completion`, `help` and `config`), so `mgit push` is ordinary Git pass-through and runs `git push` in every selected checkout. `mgit.syncPush` is read only inside `sync_command`. A `push` step in `mgit chain` runs the same pass-through, so it ignores the veto too.
 
 No document states that `mgit push` is the deliberate way round the veto. The veto's scope follows from MGIT-PUSH-GUARD, which was about sync alone: KI-TOOL-MGIT-CLI-033's Boundary takes in only the `sync` command, and README, the running-commands guide, `man/mgit.1`, MGIT-WS-018 and the changelog all describe the veto as stopping sync. Pass-through was simply not considered, so the behaviour reads as an unintended gap rather than a designed override; but pass-through by design hands Git its command unchanged, so whether mgit should ever refuse a Git command is Kris's call.
 
@@ -38,7 +38,7 @@ No document states that `mgit push` is the deliberate way round the veto. The ve
 
 ## Current state
 
-`mgit.syncPush` is read only inside `sync_command` in [`bin/mgit`](../../bin/mgit). `push` is not an mgit-owned command, so `mgit push` passes straight to `git push` in every selected checkout, and a `push` step in `mgit chain` runs the same pass-through; neither reads the veto. The documentation describes the veto as stopping sync alone. Three choices are still open, listed under Discussion; planning settles them before the record is Ready.
+`mgit.syncPush` is read only inside `sync_command` in [`bin/mgit`](../../../bin/mgit). `push` is not an mgit-owned command, so `mgit push` passes straight to `git push` in every selected checkout, and a `push` step in `mgit chain` runs the same pass-through; neither reads the veto. The documentation describes the veto as stopping sync alone. Three choices are still open, listed under Discussion; planning settles them before the record is Ready.
 
 ## Steps
 
@@ -53,7 +53,7 @@ No document states that `mgit push` is the deliberate way round the veto. The ve
 
 ## Verify
 
-The [definition of done](../guides/developer/definition-of-done.md) gate passes: `ki repo audit --repo .`, `shellcheck bin/mgit install.sh`, `bash -n bin/mgit install.sh`, `bats tests/`, `mandoc -T lint man/mgit.1` and `git diff --check`, with the new push and chain cases among the passing.
+The [definition of done](../../guides/developer/definition-of-done.md) gate passes: `ki repo audit --repo .`, `shellcheck bin/mgit install.sh`, `bash -n bin/mgit install.sh`, `bats tests/`, `mandoc -T lint man/mgit.1` and `git diff --check`, with the new push and chain cases among the passing.
 
 ## Dependencies / blocks
 

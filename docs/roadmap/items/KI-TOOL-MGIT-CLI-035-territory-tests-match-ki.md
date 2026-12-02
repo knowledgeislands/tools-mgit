@@ -1,16 +1,16 @@
 ---
-id: KI-TOOL-MGIT-CLI-035
-area: CLI
+ki-id: KI-TOOL-MGIT-CLI-035
+ki-area: CLI
 title: Territory tests match ki
-priority: medium
-size: s
-assignee: owner
-status: triage
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-11-24T11:59:06Z
-updated_at: 2026-11-24T11:59:06Z
+ki-priority: medium
+ki-size: s
+ki-assignee: owner
+ki-status: triage
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-11-24T11:59:06Z
+ki-updated-at: 2026-11-24T11:59:06Z
 ---
 
 # Territory tests match ki
@@ -23,7 +23,7 @@ Bring tools-mgit's territory producer tests in line with how `ki` 0.14 and later
 
 `tests/territory-producer.bats` test 3, "real producer blocks selected missing roots and missing member registrations before dispatch", fails against `ki` 0.17.0 and later when run with `MGIT_KI_PRODUCER`; the other seven pass. Rechecked on 24 November 2026 on sol with `ki` 0.17.0: the test still fails at its first assertion, `assert_no_dispatch -t short` (line 112), so `mgit -t short` no longer refuses to dispatch when a selected root is missing, or dispatches regardless.
 
-The [definition of done](../guides/developer/definition-of-done.md) requires the producer proof for selector changes, so while this fails no selector change can pass its gate honestly.
+The [definition of done](../../guides/developer/definition-of-done.md) requires the producer proof for selector changes, so while this fails no selector change can pass its gate honestly.
 
 Source: ki.tools's change 10, 4.2 (TERRITORY-TEST), in the Cairn store, `work/ki/ki.tools/10-ki-sop-tools-legacy.change.md`. Kris asked on 24 November 2026 for it to be captured as its own tools-mgit record.
 

@@ -84,8 +84,8 @@ Run `mgit help`, `mgit help <command>`, or `man mgit` for the complete command r
 
 ## Documentation
 
-- [User guide](docs/guides/user/README.md) — installation, command execution, repository sets, and worktrees.
-- [Developer guide](docs/guides/developer/README.md) — local development and verification.
+- [User guide](docs/guides/user/_index.md) — installation, command execution, repository sets, and worktrees.
+- [Developer guide](docs/guides/developer/_index.md) — local development and verification.
 - [Changelog](CHANGELOG.md) — the consolidated pre-1.0 command and feature baseline.
 
 ## Maintainer
@@ -94,7 +94,7 @@ Kris Brown maintains `mgit`. The repository roadmap is the canonical maintenance
 
 ## Contributing
 
-Pull requests are welcome. Follow the [developer guide](docs/guides/developer/README.md), use Conventional Commit messages, and run its complete verification gate before submitting a change.
+Pull requests are welcome. Follow the [developer guide](docs/guides/developer/_index.md), use Conventional Commit messages, and run its complete verification gate before submitting a change.
 
 ## License
 

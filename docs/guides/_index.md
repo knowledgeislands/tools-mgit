@@ -2,8 +2,8 @@
 
 These guides explain how to use, develop, and release `mgit`. Every practical document about the command lives here, under the audience that needs it.
 
-- [User guide](user/README.md) covers installation, commands, repository-set manifests, and worktrees.
-- [Developer guides](developer/README.md) cover delivery readiness, local development, verification, and release publication.
+- [User guide](user/_index.md) covers installation, commands, repository-set manifests, and worktrees.
+- [Developer guides](developer/_index.md) cover delivery readiness, local development, verification, and release publication.
 
 ## What lives elsewhere
 
