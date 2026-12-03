@@ -10,14 +10,14 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-26T02:55:00Z
-ki-updated-at: 2026-11-26T02:55:00Z
+ki-updated-at: 2026-12-03T03:54:00Z
 ---
 
 # KI-TOOL-MGIT-CLI-036: Sync as chain recipe
 
 ## Goal
 
-`mgit sync` becomes a built-in recipe on the `mgit chain` engine, keeping its push guard and the `mgit.syncPush` veto, with `--exclude <prefix>`, `--merge` and `--json` giving a reason per skipped checkout, and a check-only run that does not fetch. It never forces, stashes or touches uncommitted files.
+`mgit sync` becomes a built-in recipe on the `mgit chain` engine, keeping its push guard and the `mgit.syncPush` veto, so sync never loses the veto when it is rebuilt on `chain`; whether the veto also binds push steps in other `chain` recipes is KI-TOOL-MGIT-CLI-034's to settle. It comes with `--exclude <prefix>`, `--merge` and `--json` giving a reason per skipped checkout, and a check-only run that does not fetch. It never forces, stashes or touches uncommitted files.
 
 ## Context
 
@@ -41,3 +41,5 @@ Captured as triage from the ki.tools reset map ([4.1](https://github.com/krisb/k
 ## Discussion
 
 **Rollout:** once it lands, sol and terra adopt `mgit sync` in place of their own sync loops, which personal.rig.summit and the rigs are told of along the tree. The mgit cache (MGIT-CACHE-SCOPE) goes to Kris in plain language before it is designed. Captured as triage for Kris to adopt or cancel.
+
+Decided overnight, 3 December 2026, under Kris's overnight grant, after a blind review: the push-veto clause stays, and now points at KI-TOOL-MGIT-CLI-034. Dropping it would let sync lose the veto if 034 settles that the veto does not bind `chain`'s push steps.
