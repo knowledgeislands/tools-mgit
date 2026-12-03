@@ -2,6 +2,7 @@
 ki-id: KI-TOOL-MGIT-CLI-036
 ki-area: CLI
 title: Sync as chain recipe
+ki-project: tools-burndown
 ki-priority: medium
 ki-size: l
 ki-assignee: work/ki.tools
@@ -10,7 +11,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-26T02:55:00Z
-ki-updated-at: 2026-12-03T03:54:00Z
+ki-updated-at: 2026-12-03T07:19:08Z
 ---
 
 # KI-TOOL-MGIT-CLI-036: Sync as chain recipe

@@ -4,6 +4,7 @@ ki-area: CLI
 title: Push honours sync veto
 ki-kind: deliver
 ki-purpose: corrective
+ki-project: tools-burndown
 ki-component: cli
 ki-priority: high
 ki-size: s
@@ -14,7 +15,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-21T10:58:22Z
-ki-updated-at: 2026-11-22T20:28:53Z
+ki-updated-at: 2026-12-03T07:19:08Z
 ---
 
 # Push honours sync veto

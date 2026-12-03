@@ -2,6 +2,7 @@
 ki-id: KI-TOOL-MGIT-CLI-035
 ki-area: CLI
 title: Territory tests match ki
+ki-project: tools-burndown
 ki-priority: medium
 ki-size: s
 ki-assignee: owner
@@ -10,7 +11,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-24T11:59:06Z
-ki-updated-at: 2026-11-24T11:59:06Z
+ki-updated-at: 2026-12-03T07:19:08Z
 ---
 
 # Territory tests match ki
