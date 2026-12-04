@@ -75,6 +75,7 @@ adapter = "roadmap"
 components = [
   "cli",
 ]
+project_required = true
 
 [skills.ki-work-roadmap.areas]
 CLI = "Command-line interface"
