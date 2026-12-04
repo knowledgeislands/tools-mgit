@@ -11,7 +11,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-24T11:59:06Z
-ki-updated-at: 2026-12-03T07:19:08Z
+ki-updated-at: 2026-12-04T08:55:00Z
 ---
 
 # Territory tests match ki
@@ -22,11 +22,11 @@ Bring tools-mgit's territory producer tests in line with how `ki` 0.14 and later
 
 ## Context
 
-`tests/territory-producer.bats` test 3, "real producer blocks selected missing roots and missing member registrations before dispatch", fails against `ki` 0.17.0 and later when run with `MGIT_KI_PRODUCER`; the other seven pass. Rechecked on 24 November 2026 on sol with `ki` 0.17.0: the test still fails at its first assertion, `assert_no_dispatch -t short` (line 112), so `mgit -t short` no longer refuses to dispatch when a selected root is missing, or dispatches regardless.
+`tests/territory-producer.bats` test 3, "real producer blocks selected missing roots and missing member registrations before dispatch", fails against `ki` 0.17.0 and later when run with `MGIT_KI_PRODUCER`; the other seven pass. Rechecked on 24 November 2026 on sol with `ki` 0.17.0: the test still fails at its first assertion, `assert_no_dispatch -t short` (line 112), so `mgit -t short` no longer refuses to dispatch when a selected root is missing, or dispatches regardless. Rechecked on 4 December 2026 on sol with `ki` 0.18.0: the same test fails at the same assertion, and the other seven pass.
 
 The [definition of done](../../guides/developer/definition-of-done.md) requires the producer proof for selector changes, so while this fails no selector change can pass its gate honestly.
 
-Source: ki.tools's change 10, 4.2 (TERRITORY-TEST), in the Cairn store, `work/ki/ki.tools/10-ki-sop-tools-legacy.change.md`. Kris asked on 24 November 2026 for it to be captured as its own tools-mgit record.
+Source: ki.tools's change 10, 4.2 (TERRITORY-TEST), in the Cairn store, `work/ki/ki.tools/10-ki-sop-tools-legacy.change.md`. Kris asked on 24 November 2026 for it to be captured as its own tools-mgit record. ki.summit's Ki sop main legacy (20), 7.3 consequence 2, handed TERRITORY-TEST to ki.tools again on 3 December 2026 as "one tools-mgit territory test fails against `ki` 0.14 and later, recommended as a new tools-mgit record, none captured"; this is that record.
 
 ## Boundary
 
