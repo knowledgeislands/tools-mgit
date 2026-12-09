@@ -8,7 +8,7 @@ ki-project: tools-burndown
 ki-component: cli
 ki-priority: high
 ki-size: s
-ki-assignee: work/ki.summit
+ki-assignee: work/ki.tools
 ki-horizon: next
 ki-status: draft
 ki-blocks: []
