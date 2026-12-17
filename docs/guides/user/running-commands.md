@@ -152,7 +152,7 @@ The existing selectors and filters narrow the same way as ordinary commands:
 mgit --filter 'tools-' sync
 mgit --filter 'tools-' sync --push
 mgit --filter 'tools-' sync --verbose
-mgit --territory knowledge-islands sync
+mgit --territory ki sync
 ```
 
 ## See what is outstanding
@@ -191,7 +191,7 @@ When `ki` is installed, use a territory handle, the registered estate or the ter
 
 ```sh
 mgit -t knowledge-islands --filter tools- --filter kit- status
-mgit --territory knowledge-islands sync
+mgit --territory ki sync
 mgit --estate status
 mgit --principals -R pwd
 ```
