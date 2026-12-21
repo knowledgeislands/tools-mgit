@@ -26,11 +26,11 @@ Let a repository that sets `git config mgit.syncPush false` opt out of every pus
 
 ## Context
 
-Kitteth reported on 21 November 2026 that held commits went out on 19 and 20 November through Kris's own `mgit sync --push` and `mgit push`. [KI-TOOL-MGIT-CLI-033](https://github.com/knowledgeislands/tools-mgit/blob/70fffecb60e252880844892e21a9abd4625cb48b/docs/roadmap/KI-TOOL-MGIT-CLI-033-sync-push-guard.md), awaiting review, delivered Kris's MGIT-PUSH-GUARD decision: `mgit sync` pushes only with `--push`, and `mgit.syncPush` false is a hard per-repository veto that neither `--push` nor `-i` overrides.
+Kitteth reported on 21 November 2026 that held commits went out on 19 and 20 November through Kris's own `mgit sync --push` and `mgit push`. [KI-TOOL-MGIT-CLI-033](https://github.com/knowledgeislands/tools-mgit/blob/70fffecb60e252880844892e21a9abd4625cb48b/docs/roadmap/KI-TOOL-MGIT-CLI-033-sync-push-guard.md), awaiting review, delivered the push-guard decision: `mgit sync` pushes only with `--push`, and `mgit.syncPush` false is a hard per-repository veto that neither `--push` nor `-i` overrides.
 
 The code confirms the gap. `push` is not an mgit-owned command (`is_mgit_command` in [`bin/mgit`](../../../bin/mgit) names only `register`, `repair`, `doctor`, `diag`, `sync`, `overview`, `structure`, `worktree`, `chain`, `learn`, `completion`, `help` and `config`), so `mgit push` is ordinary Git pass-through and runs `git push` in every selected checkout. `mgit.syncPush` is read only inside `sync_command`. A `push` step in `mgit chain` runs the same pass-through, so it ignores the veto too.
 
-No document states that `mgit push` is the deliberate way round the veto. The veto's scope follows from MGIT-PUSH-GUARD, which was about sync alone: KI-TOOL-MGIT-CLI-033's Boundary takes in only the `sync` command, and README, the running-commands guide, `man/mgit.1`, MGIT-WS-018 and the changelog all describe the veto as stopping sync. Pass-through was simply not considered, so the behaviour reads as an unintended gap rather than a designed override; but pass-through by design hands Git its command unchanged, so whether mgit should ever refuse a Git command is Kris's call.
+No document states that `mgit push` is the deliberate way round the veto. The veto's scope follows from the push-guard decision, which was about sync alone: KI-TOOL-MGIT-CLI-033's Boundary takes in only the `sync` command, and README, the running-commands guide, `man/mgit.1`, MGIT-WS-018 and the changelog all describe the veto as stopping sync. Pass-through was simply not considered, so the behaviour reads as an unintended gap rather than a designed override; but pass-through by design hands Git its command unchanged, so whether mgit should ever refuse a Git command is Kris's call.
 
 ## Boundary
 
@@ -69,4 +69,4 @@ The question for Kris: should the `mgit.syncPush` veto also bind `mgit push` and
 
 ### Adoption
 
-Kris adopted the record on 22 November 2026 on the question cards in Loreward's Home Chat: ADOPT-MGIT-034 a at about 19:58 GMT, "Adopt, draft at Soon", and, since the card offered Soon against ROADMAP-UPCOMING-NEW a, which admits new work only at Now or Next, ADOPT-MGIT-034-HORIZON a at about 20:10 GMT, "Next". Both answers are recorded in ki.summit's change 20, 4.2, in the Cairn store, `work/ki/ki.summit/20-ki-sop-main-legacy.change.md`. It is held by ki.summit for ki.tools while that seat is vacant. The adoption gate passes: Kris's approval, its home in tools-mgit's CLI, size `s`, and a known next step, settling the three choices above while planning it to Ready.
+The record is adopted at the `next` horizon. It is held by ki.summit for ki.tools while the seat is vacant. Its adoption gate passes: home in tools-mgit's CLI, size `s`, and a known next step, settling the three choices above while planning to Ready.

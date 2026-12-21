@@ -25,7 +25,7 @@ ki-updated-at: 2026-12-03T07:19:08Z
 Kris's asks from ki.sop.tools' legacy and the Observatory's sync review, carried on one record:
 
 - **SYNC-RECIPE**, ki.prj.tools-burndown's queue: safe fast-forward and publish steps over `mgit chain`, taken once KI-TOOL-MGIT-CLI-032 was accepted (it is, and pruned at tools-mgit 41c1766).
-- **MGIT-AUTO** (Kris, MGIT-AUTO a, 27 October 2026, [legacy line](https://github.com/krisb/ki-cairn-store/blob/b759e7b4506da8df0c4ca680f577bae82f7cfe57/work-legacy/batch-01-initial/ki/ki.sop.tools/folded/ki.prj.tools-burndown/messages.md?plain=1#L49)): `mgit sync --merge`, `--exclude <prefix>` and `--json` with a reason per skipped checkout; never force, stash or touch uncommitted files.
+- **MGIT-AUTO** ([legacy line](https://github.com/krisb/ki-cairn-store/blob/b759e7b4506da8df0c4ca680f577bae82f7cfe57/work-legacy/batch-01-initial/ki/ki.sop.tools/folded/ki.prj.tools-burndown/messages.md?plain=1#L49)): `mgit sync --merge`, `--exclude <prefix>` and `--json` with a reason per skipped checkout; never force, stash or touch uncommitted files.
 - **The Observatory's two:** its [sync brief](https://github.com/krisb/ki-cairn-store/blob/b759e7b4506da8df0c4ca680f577bae82f7cfe57/work-legacy/batch-01-initial/ki/ki.reg.agora/folded/ki.prj.observatory/sync/observatory-sync-brief.md) found the local implementation narrower than the proposed pass, naming SYNC-RECIPE and MGIT-AUTO as the two tools-mgit pieces it needs.
 
 At 0.18.0 `mgit sync` fetches every tracked branch, fast-forwards a branch only behind, pushes one only ahead only with `--push`, honours `mgit.syncPush = false`, and names every skipped checkout with its reason in one tally; the push guard (KI-TOOL-MGIT-CLI-033) is done and KI-TOOL-MGIT-CLI-034 (draft, `next`) stands beside this.
@@ -43,4 +43,4 @@ Captured as triage from the ki.tools reset map ([4.1](https://github.com/krisb/k
 
 **Rollout:** once it lands, sol and terra adopt `mgit sync` in place of their own sync loops, which personal.rig.summit and the rigs are told of along the tree. The mgit cache (MGIT-CACHE-SCOPE) goes to Kris in plain language before it is designed. Captured as triage for Kris to adopt or cancel.
 
-Decided overnight, 3 December 2026, under Kris's overnight grant, after a blind review: the push-veto clause stays, and now points at KI-TOOL-MGIT-CLI-034. Dropping it would let sync lose the veto if 034 settles that the veto does not bind `chain`'s push steps.
+The push-veto clause stays, and now points at KI-TOOL-MGIT-CLI-034. Dropping it would let sync lose the veto if 034 settles that the veto does not bind `chain`'s push steps.

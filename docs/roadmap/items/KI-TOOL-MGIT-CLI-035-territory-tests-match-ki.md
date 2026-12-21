@@ -26,7 +26,7 @@ Bring tools-mgit's territory producer tests in line with how `ki` 0.14 and later
 
 The [definition of done](../../guides/developer/definition-of-done.md) requires the producer proof for selector changes, so while this fails no selector change can pass its gate honestly.
 
-Source: ki.tools's change 10, 4.2 (TERRITORY-TEST), in the Cairn store, `work/ki/ki.tools/10-ki-sop-tools-legacy.change.md`. Kris asked on 24 November 2026 for it to be captured as its own tools-mgit record. ki.summit's Ki sop main legacy (20), 7.3 consequence 2, handed TERRITORY-TEST to ki.tools again on 3 December 2026 as "one tools-mgit territory test fails against `ki` 0.14 and later, recommended as a new tools-mgit record, none captured"; this is that record.
+Source: ki.tools's change 10, 4.2 (TERRITORY-TEST), in the Cairn store, `work/ki/ki.tools/10-ki-sop-tools-legacy.change.md`. ki.summit's Ki sop main legacy (20), 7.3 consequence 2, handed TERRITORY-TEST to ki.tools again as "one tools-mgit territory test fails against `ki` 0.14 and later, recommended as a new tools-mgit record, none captured"; this is that record.
 
 ## Boundary
 
