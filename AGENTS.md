@@ -15,3 +15,7 @@ Use the [definition of done](docs/guides/developer/definition-of-done.md) for MG
 ## Local boundaries
 
 `bin/mgit` owns `MGIT_VERSION`. Preserve the discriminated `.mgit.toml` repository/workspace model and exact repository-selection boundary. Exercise mutating behaviour in disposable Git repositories with isolated configuration.
+
+## Working contract
+
+- Develop `tools-mgit` only in a linked worktree. Under `ki-git`, fast-forward verified changes into the primary `main` checkout so every session runs committed code.
