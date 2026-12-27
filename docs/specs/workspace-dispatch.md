@@ -66,10 +66,6 @@ _Evidence:_ The named source and Bats checks implement this requirement and pass
 
 ## Repository narrowing
 
-### MGIT-WS-007 — ~~Alternative group membership~~ (deprecated)
-
-### MGIT-WS-008 — ~~Named-group management~~ (deprecated)
-
 ### MGIT-WS-009 — Filter composition
 
 `--filter` MUST accept nonempty literal case-sensitive directory-basename prefixes, repeatable with OR semantics; it has no short letter, and `-f` MUST be a status-`2` usage error that names `--filter` and runs nothing. Default discovery and offline snapshots MUST use the same basename predicate locally, before worktree expansion. Explicit KI scopes MUST pass filters to the producer before physical-root validation. Empty prefixes and zero matches MUST fail before dispatch; no glob option or alias exists.
@@ -143,10 +139,6 @@ _Conformance:_ conforming
 _Verify:_ `bats tests/mgit.bats` — `discriminated manifests reject mixed document kinds`; `register migrates a legacy structural group to direct members`; `register refuses to discard legacy alternative groups`; `repair dry-run previews and default repairs a structural default workspace`; `repair keeps repository metadata and refuses unknown or alternative shapes`; `repair rejects the removed apply option without writing`.
 
 _Evidence:_ The named source and Bats checks implement this requirement and pass in the repository CI gate.
-
-### MGIT-WS-016 — ~~Explicit configuration migration~~ (deprecated)
-
-### MGIT-WS-017 — ~~Configuration conflict refusal~~ (deprecated)
 
 ## Repository synchronization
 
@@ -269,3 +261,7 @@ _Conformance:_ conforming
 _Verify:_ `bats tests/mgit.bats` — `chain splits at --then and passes every other word to Git`; `chain splits at every literal --then, so a path of that name is written ./--then`; `chain stops a checkout at its first failing step while others carry on, leaving quiet checkouts out`; `chain counts a checkout it cannot enter as failed to start, with every step not run`; `chain runs checkouts in parallel up to the job limit`; `verbose chain streams each checkout's steps in turn and keeps the tally`; `json prints chain results as one document`; `chain recipes come from Git configuration and split like shell words`; `a lone recipe name runs ahead of Git but never shadows an mgit command`; `chain syntax is validated before anything runs`.
 
 _Evidence:_ The named Bats cases run chains in disposable repositories and show Git flags surviving the split, the `./--then` path, a checkout stopping at its failing step while the others complete, a failing first step counted as stopped, a completed checkout without output left out and counted as quiet, a checkout that cannot be entered counted as failed to start with every step not run, concurrency up to the job limit, streamed and JSON forms, recipe quoting and errors, recipe precedence over a Git alias, `-B` and `-R` bypassing it, an mgit-owned command never shadowed, and usage errors with no side effect.
+
+## Reserved
+
+- MGIT-WS-007, MGIT-WS-008, MGIT-WS-016, MGIT-WS-017
