@@ -6,12 +6,13 @@ ki-project: tools-burndown
 ki-priority: medium
 ki-size: s
 ki-assignee: owner
-ki-status: triage
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-24T11:59:06Z
-ki-updated-at: 2026-12-04T08:55:00Z
+ki-updated-at: 2026-12-27T20:00:08Z
 ---
 
 # Territory tests match ki
@@ -32,6 +33,10 @@ Source: ki.tools's change 10, 4.2 (TERRITORY-TEST), in the Cairn store, `work/ki
 
 - **In:** `tests/territory-producer.bats` and, if the test shows mgit's selection is wrong rather than the test's expectation, the selection code in `bin/mgit` that blocks missing roots and missing member registrations before dispatch; the definition of done's producer note if the supported `ki` range changes.
 - **Out:** changes to `ki` itself, which tools-ki owns; `mgit sync` and the scheduled-sync faults; any release or version bump.
+
+## Cancelled
+
+Cancelled on 27 December 2026 with Kris's agreement, in the Knowledge Islands roadmap cut: it is test-only, and no selector change is planned. It leaves no outstanding change.
 
 ## Discussion
 
