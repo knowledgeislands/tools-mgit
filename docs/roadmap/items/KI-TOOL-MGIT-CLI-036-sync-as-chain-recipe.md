@@ -6,12 +6,13 @@ ki-project: tools-burndown
 ki-priority: medium
 ki-size: l
 ki-assignee: work/ki.tools
-ki-status: triage
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-26T02:55:00Z
-ki-updated-at: 2026-12-03T07:19:08Z
+ki-updated-at: 2026-12-27T13:15:28Z
 ---
 
 # KI-TOOL-MGIT-CLI-036: Sync as chain recipe
@@ -38,6 +39,10 @@ Captured as triage from the ki.tools reset map ([4.1](https://github.com/krisb/k
 
 - **In:** `mgit sync` as a chain recipe with the flags above and a check-only mode; the scheduled-sync faults as cases to recheck.
 - **Out:** a scheduled sync job and where it runs, which personal.rig.summit's jobs register settles (MGIT-SYNC-JOB); any force, stash or change to uncommitted files.
+
+## Cancelled
+
+Declined: this work is not carried forward.
 
 ## Discussion
 
